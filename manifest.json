@@ -1,10 +1,10 @@
 {
-  "version": "0.9.11",
-  "url": "https://raw.githubusercontent.com/out-the-door/otd-firmware/main/bin/otd-0.9.11.bin",
-  "size": 1623952,
-  "sha256": "526fce0d71fdb1695fb06ebfa2ee9c72b02be1785d2cda2a36d8f415d0c303b0",
-  "sig": "MEQCIHPSVY2uiMAxJhmWhMwylFWi3FWRuNnzfk7Pcahc60SyAiAq+9t15HqQ+KGjzuXtCa9+g+aTK83mn2S/+ZVLl3Ll/Q==",
-  "notes": "Snow now shows a real snowflake instead of an empty box",
+  "version": "0.9.12",
+  "url": "https://raw.githubusercontent.com/out-the-door/otd-firmware/main/bin/otd-0.9.12.bin",
+  "size": 1625280,
+  "sha256": "b314e2e175aae2a2c96f419c0d9d1e1651adff8efc00251b6f0f0e53e2189bd4",
+  "sig": "MEUCIDU7PPA3KUHWJh7TzzpWqxoT44YKSCrsso/uC9JMvaM/AiEAimuxk4Xb6A8uFArqix9G0U/m+L1TP6j10LxJVqU/0Q0=",
+  "notes": "Bus columns: name both lines yourself; option to hide the transit logo",
   "min_fw": "0.9.1",
-  "published": "2026-11-13T16:32:53Z"
+  "published": "2026-12-12T16:25:45Z"
 }
