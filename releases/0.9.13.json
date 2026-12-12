@@ -1,0 +1,10 @@
+{
+  "version": "0.9.13",
+  "url": "https://raw.githubusercontent.com/out-the-door/otd-firmware/main/bin/otd-0.9.13.bin",
+  "size": 1630096,
+  "sha256": "94b924619f65b31bacb997daf341365d40b7114a865e89dd6da85f1e2e58dbce",
+  "sig": "MEUCIQCz6FW66XeiMqd/hRlyFzSYczthvekMkWU5OP0DsUsqUwIgefZxJKIv3nK4RoNlQYY0m7yV0D+1FjJucUxrbSVvH0E=",
+  "notes": "Settings page always loads fresh after an update",
+  "min_fw": "0.9.1",
+  "published": "2026-12-12T18:48:45Z"
+}
