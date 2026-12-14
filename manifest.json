@@ -1,10 +1,10 @@
 {
-  "version": "0.9.13",
-  "url": "https://raw.githubusercontent.com/out-the-door/otd-firmware/main/bin/otd-0.9.13.bin",
-  "size": 1630096,
-  "sha256": "94b924619f65b31bacb997daf341365d40b7114a865e89dd6da85f1e2e58dbce",
-  "sig": "MEUCIQCz6FW66XeiMqd/hRlyFzSYczthvekMkWU5OP0DsUsqUwIgefZxJKIv3nK4RoNlQYY0m7yV0D+1FjJucUxrbSVvH0E=",
-  "notes": "Settings page always loads fresh after an update",
+  "version": "0.9.14",
+  "url": "https://raw.githubusercontent.com/out-the-door/otd-firmware/main/bin/otd-0.9.14.bin",
+  "size": 1630576,
+  "sha256": "c4016a09163f70467b3567a048da17dbcf585e04b40b932dd9b6329302ae0b5a",
+  "sig": "MEQCIDeQsYinf07DB7gChADp5CADS1JL8t1Neq/dTdm/hDDJAiAKs1joxd0XgyE+jke2EK9uzAoI84nKNFd/Ocq380cspw==",
+  "notes": "Hide any transit logo, subway included; 3+ trains start with the circle off",
   "min_fw": "0.9.1",
-  "published": "2026-12-12T18:48:45Z"
+  "published": "2026-12-14T22:52:44Z"
 }

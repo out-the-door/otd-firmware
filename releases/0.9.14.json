@@ -1,0 +1,10 @@
+{
+  "version": "0.9.14",
+  "url": "https://raw.githubusercontent.com/out-the-door/otd-firmware/main/bin/otd-0.9.14.bin",
+  "size": 1630576,
+  "sha256": "c4016a09163f70467b3567a048da17dbcf585e04b40b932dd9b6329302ae0b5a",
+  "sig": "MEQCIDeQsYinf07DB7gChADp5CADS1JL8t1Neq/dTdm/hDDJAiAKs1joxd0XgyE+jke2EK9uzAoI84nKNFd/Ocq380cspw==",
+  "notes": "Hide any transit logo, subway included; 3+ trains start with the circle off",
+  "min_fw": "0.9.1",
+  "published": "2026-12-14T22:52:44Z"
+}
